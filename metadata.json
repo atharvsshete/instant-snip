@@ -1,0 +1,12 @@
+{
+  "uuid": "instant-snip@local",
+  "name": "Instant Snip",
+  "description": "Automatically captures and copies the screenshot on mouse release after dragging a selection in GNOME's screenshot UI, with optional OCR and Gradia editor integration.",
+  "url": "https://github.com/atharvsshete/instant-snip",
+  "shell-version": [
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}
